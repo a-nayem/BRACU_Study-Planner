@@ -1,0 +1,342 @@
+# --- COMPUTER SCIENCE (CSE) ---
+CSE101:Introduction to Computer Science:1
+CSE110:Programming Language I:1
+CSE111:Programming Language II:2
+CSE161:Computer Programming:1
+CSE220:Data Structures:3
+CSE221:Algorithms:3
+CSE230:Discrete Mathematics:2
+CSE250:Circuits and Electronics:2
+CSE251:Electronic Devices and Circuits:2
+CSE260:Digital Logic Design:2
+CSE310:Object Oriented Programming:2
+CSE320:Data Communications:2
+CSE321:Operating Systems:3
+CSE330:Numerical Methods:2
+CSE331:Automata and Computability:3
+CSE340:Computer Architecture:3
+CSE341:Microprocessors:3
+CSE350:Electronic Devices and Circuits II:3
+CSE360:Computer Interfacing:2
+CSE370:Database Systems:2
+CSE391:Programming for the Internet:2
+CSE400:Project and Thesis:3
+CSE420:Compiler Design:3
+CSE421:Computer Networks:2
+CSE422:Artificial Intelligence:3
+CSE423:Computer Graphics:2
+CSE424:Pattern Recognition:3
+CSE425:Concepts of Programming Languages:2
+CSE426:Introduction to VLSI Design:3
+CSE427:Machine Learning:3
+CSE428:Image Processing:3
+CSE429:Computer Vision:3
+CSE460:Embedded Systems:3
+CSE461:Introduction to Robotics:3
+CSE470:Software Engineering:2
+CSE471:Systems Analysis and Design:2
+CSE472:Human Computer Interaction:2
+CSE473:Digital Signal Processing:3
+CSE474:Simulation and Modeling:2
+CSE490:Special Topics:2
+CSE491:Independent Study:2
+
+# --- ELECTRICAL & ELECTRONIC ENGINEERING (EEE) ---
+EEE101:Introduction to Electrical Engineering:1
+EEE201:Electrical Circuits I:2
+EEE202:Electrical Circuits I Laboratory:1
+EEE203:Electrical Circuits II:2
+EEE204:Electrical Circuits II Laboratory:1
+EEE205:Electronic Circuits I:2
+EEE206:Electronic Circuits I Laboratory:1
+EEE207:Electronic Circuits II:3
+EEE208:Electronic Circuits II Laboratory:1
+EEE209:Semiconductor Device Physics:3
+EEE221:Energy Conversion I:2
+EEE223:Energy Conversion II:3
+EEE224:Energy Conversion Laboratory:1
+EEE241:Electromagnetic Waves and Fields:3
+EEE243:Signals and Systems:3
+EEE301:Control Systems:3
+EEE302:Control Systems Laboratory:1
+EEE303:Digital Electronics:2
+EEE304:Digital Electronics Laboratory:1
+EEE305:Communication Theory:3
+EEE306:Communication Theory Laboratory:1
+EEE307:Microprocessor System Design:3
+EEE308:Microprocessor System Design Laboratory:1
+EEE321:Power System I:3
+EEE323:Power System II:3
+EEE324:Power System Laboratory:1
+EEE325:Power Electronics:3
+EEE326:Power Electronics Laboratory:1
+EEE341:Microwave Engineering:3
+EEE342:Microwave Engineering Laboratory:1
+EEE343:Optical Fiber Communications:2
+EEE361:Data Communications:2
+EEE363:Computer Networks:2
+EEE364:Computer Networks Laboratory:1
+EEE401:High Voltage Engineering:3
+EEE402:High Voltage Engineering Laboratory:1
+EEE411:VLSI Design:3
+EEE412:VLSI Design Laboratory:1
+EEE421:Power Plant Engineering:2
+EEE423:Power System Protection:3
+EEE424:Power System Protection Laboratory:1
+EEE425:Power System Reliability:3
+EEE427:Power System Operation and Control:3
+EEE441:Antennas and Propagation:3
+EEE443:Satellite Communications:2
+EEE461:Digital Communication:3
+EEE463:Wireless Communication:3
+EEE465:Multimedia Communication:2
+EEE490:Special Topics:2
+EEE491:Independent Study:2
+
+# --- MATHEMATICS & STATISTICS (MAT/STA) ---
+MAT101:Fundamentals of Mathematics:1
+MAT110:Differential Calculus and Co-ordinate Geometry:2
+MAT120:Integral Calculus and Differential Equations:3
+MAT203:Introduction to Finite Mathematics:2
+MAT204:Complex Variables and Fourier Analysis:3
+MAT205:Introduction to Partial Differential Equations:3
+MAT215:Linear Algebra and Vector Analysis:3
+MAT216:Laplace Transforms and Boundary Value Problems:3
+STA101:Introduction to Statistics:1
+STA201:Elements of Statistics and Probabilities:2
+STA301:Modern Probability Theory and Stochastic Processes:3
+
+# --- NATURAL SCIENCES (PHY/CHE/BIO/ENV) ---
+PHY101:Introduction to Physics:1
+PHY111:Principles of Physics I:2
+PHY112:Principles of Physics II:2
+PHY113:Physics I:2
+PHY114:Physics II:2
+PHY115:Physics III:3
+PHY201:Solid State Physics:3
+PHY202:Modern Physics:2
+PHY203:Quantum Mechanics I:3
+PHY204:Statistical Mechanics:3
+PHY205:Electrodynamics I:3
+PHY301:Quantum Mechanics II:3
+PHY302:Electrodynamics II:3
+PHY303:Nuclear Physics:3
+PHY401:Astrophysics:2
+PHY402:Plasma Physics:3
+PHY403:General Relativity:3
+BIO101:Introduction to Biology:1
+BIO201:Cell Biology:2
+BIO202:Genetics:2
+BIO301:Biochemistry:3
+BIO302:Molecular Biology:3
+BIO303:Microbiology:2
+BIO401:Biotechnology:2
+BIO402:Bioinformatics:3
+CHE101:Introduction to Chemistry:1
+CHE110:Principles of Chemistry:2
+CHE201:Organic Chemistry:3
+CHE202:Inorganic Chemistry:2
+CHE301:Physical Chemistry:3
+CHE302:Analytical Chemistry:2
+CHE401:Environmental Chemistry:2
+ENV101:Introduction to Environmental Science:1
+ENV103:Elements of Environmental Science:1
+ENV201:Environmental Ecology:2
+ENV202:Environmental Pollution:2
+ENV301:Environmental Management:2
+ENV401:Climate Change:2
+
+# --- ECONOMICS (ECO) ---
+ECO101:Introduction to Microeconomics:1
+ECO102:Introduction to Macroeconomics:2
+ECO105:Introduction to Economics:1
+ECO201:Intermediate Microeconomics:2
+ECO202:Intermediate Macroeconomics:2
+ECO301:Microeconomic Analysis:3
+ECO302:Macroeconomic Analysis:3
+ECO304:Agricultural Economics:2
+ECO305:Labour Economics:2
+ECO306:Urban Economics:2
+ECO307:Mathematical Methods for Economics:3
+ECO312:Cost Benefit Analysis:2
+
+# --- ENGLISH & HUMANITIES (ENG/HUM/BNG) ---
+ENG091:Foundation Course:1
+ENG101:English Fundamentals:1
+ENG102:English Composition:1
+ENG103:Advanced Writing Skills and Presentation:2
+ENG110:English for Life:1
+ENG111:Principles of Linguistics:2
+ENG113:Introduction to English Poetry:1
+ENG114:Introduction to English Drama:1
+ENG115:Introduction to English Prose:1
+ENG201:Business Communication:1
+ENG333:Globalization and the Media:2
+HUM101:World Civilization and Culture:1
+HUM102:Introduction to Philosophy:1
+HUM103:Ethics and Culture:1
+HUM207:Narratives of Truth and Lies:1
+HUM210:Streaming Media Cultures:1
+BNG103:Bangla Language and Literature:1
+EMB101:Emergence of Bangladesh:1
+HST102:The Modern World:1
+HST103:History of Bangladesh:1
+HST104:Global History Lab:2
+
+# --- SOCIAL SCIENCES (ANT/SOC/PSY/POL) ---
+ANT101:Introduction to Anthropology:1
+ANT342:Body and Society:2
+ANT351:Gender and Development:2
+SOC101:Introduction to Sociology:1
+SOC201:Social Inequality:2
+PSY101:Introduction to Psychology:1
+PSY102:Understanding the Human Minds:1
+POL101:Introduction to Political Science:1
+POL102:Comparative Governance:2
+POL103:International Relations and Global Politics:2
+POL201:Introduction to Civic Engagement:1
+POL202:Foundations in Public Policy:2
+
+# --- BUSINESS ADMINISTRATION (BUS/ACT/FIN/MGT/MKT/MSC) ---
+BUS101:Introduction to Business:1
+BUS102:Business Basics Ethics and Environment:1
+BUS201:Business and Human Communication:1
+BUS204:Business Law and Corporate Governance:2
+BUS209:Quantitative Methods for Business:2
+BUS301:International Business:2
+BUS302:Research Methods and Business Analytics:3
+BUS321:Principles of Entrepreneurship:2
+BUS333:Social Entrepreneurship Practicum:2
+BUS334:Social Intrapreneurship Practicum:2
+BUS335:Sustainable Development and Social Enterprise:2
+ACT201:Financial Accounting:2
+ACT202:Management Accounting:2
+ACT301:Intermediate Accounting:3
+ACT401:Auditing:2
+FIN201:Financial Environment and Banking:2
+FIN301:Financial Management:2
+FIN421:Corporate Finance:3
+FIN422:Fundamentals of Investments:3
+FIN425:International Financial Management:3
+MGT211:Principles of Management:1
+MGT213:Management Practices and Organizational Behavior:2
+MGT301:Human Resource Management:2
+MGT401:Strategic Management:3
+MKT201:Principles of Marketing:1
+MKT301:Marketing Management:2
+MKT428:Strategic Marketing:3
+MSC221:Computer Applications in Business:2
+MSC301:Production and Operations Management:2
+MSC321:Management Information Systems:2
+MSC441:Introduction to Electronic Commerce:2
+MSC442:Information Technology:2
+MSC443:Applied Database Management:3
+MSC444:Systems Analysis:3
+MSC445:Computer Information Management:2
+MSC446:Marketing on the Internet:2
+MSC447:Technology Fundamentals of E-Commerce:2
+MSC448:Management of Online Business:2
+MSC451:Local Area Network Administration:3
+MSC452:E-Commerce Programming:3
+MSC453:Distributed Information Systems for Business:3
+MSC454:Managing E-Commerce Projects:2
+MSC456:E-Commerce Infrastructure:3
+MSC457:E-Commerce Risk and Security Management:3
+MSC459:Designing Web Usability:2
+MSC471:Special Issues in E-Business:2
+MSC472:Special Issues in Computer Information Management:2
+
+# --- PHARMACY (PHR) ---
+PHR101:Inorganic Pharmacy I:2
+PHR102:Organic Pharmacy:3
+PHR103:Pharmacognosy I:2
+PHR107:Inorganic Pharmacy II:2
+PHR108:Physical Pharmacy I:3
+PHR109:Physiology I:2
+PHR110:Pharmaceutical Microbiology I:2
+PHR111:Basic Anatomy:2
+PHR112:Oral Assessment I:1
+PHR201:Physical Pharmacy II:3
+PHR202:Biochemistry and Molecular Biology:3
+PHR203:Pharmaceutical Microbiology II:3
+PHR204:Physiology II:2
+PHR205:Pharmacognosy II:2
+PHR210:Pharmaceutical Analysis I:3
+PHR211:Biostatistics:2
+PHR212:Pharmaceutical Technology I:3
+PHR213:Pharmacology I:3
+PHR214:Pathology:2
+PHR215:Oral Assessment II:1
+PHR301:Medicinal Chemistry I:3
+PHR302:Pharmacology II:3
+PHR303:Pharmaceutical Technology II:3
+PHR304:Biopharmaceutics and Pharmacokinetics I:3
+PHR310:Pharmaceutical Analysis II:3
+PHR311:Medicinal Chemistry II:3
+PHR312:Pharmaceutical Engineering:3
+PHR313:Biopharmaceutics and Pharmacokinetics II:3
+PHR314:Pharmaceutical Management:2
+PHR315:Oral Assessment III:1
+PHR401:Medicinal Chemistry III:3
+PHR402:Pharmaceutical Technology III:3
+PHR403:Pharmaceutical Biotechnology:3
+PHR404:Cosmetology:2
+PHR405:Clinical Pharmacy:3
+PHR410:Advanced Pharmaceutical Analysis:3
+PHR411:Pharmacology III:3
+PHR412:Hospital and Community Pharmacy:2
+PHR413:Pharmaceutical Regulatory Affairs:2
+PHR414:Thesis or Project:3
+PHR415:Oral Assessment IV:1
+
+# --- LAW (LAW) ---
+LAW101:Introduction to Law:1
+LAW102:Legal System of Bangladesh:2
+LAW201:Constitutional Law:2
+LAW202:Contract Law:2
+LAW301:Criminal Law:3
+LAW302:Land Law:2
+
+# --- ARCHITECTURE (ARC) ---
+ARC101:Design I:2
+ARC102:Design II:2
+ARC121:History of Art and Architecture I:1
+ARC122:History of Art and Architecture II:1
+ARC211:Digital Visualization:2
+ARC212:Landscape Design:2
+ARC311:Working Drawings and Details:3
+ARC321:History of Art and Architecture IV:2
+ARC411:Interior Design:2
+ARC412:Urban Design:3
+
+# --- CORE STUDIES (CST) ---
+CST201:Luxury and Oppression in a Globalized World:2
+CST204:Communication for Social Change:2
+CST301:For the Love of Food:1
+CST302:The Pursuit of Wellbeing:1
+CST303:Law for Life Peace and Justice:2
+CST304:Documentary Film Theory and Practice:2
+CST305:Borders and Beyond Past and Future:2
+CST306:Ethical Leadership:1
+CST307:Art Community and the Future:1
+CST308:Social Dimensions of Faith and Development:2
+CST309:Global Citizenship:1
+CST310:Social Cohesion and Peace Building:2
+CST314:Visual Storytelling:2
+CST333:Personal Finance for Sustainable Economic Wellbeing:1
+
+# --- LABS ---
+CSE110L:Programming Language I Laboratory:1
+CSE111L:Programming Language II Laboratory:1
+CSE220L:Data Structures Laboratory:1
+CSE221L:Algorithms Laboratory:1
+CSE260L:Digital Logic Design Laboratory:1
+CSE341L:Microprocessors Laboratory:1
+CSE370L:Database Systems Laboratory:1
+PHY111L:Principles of Physics I Laboratory:1
+PHY112L:Principles of Physics II Laboratory:1
+CHE110L:Principles of Chemistry Laboratory:1
+MAT120L:Integral Calculus and Differential Equations:3
+
+# --- POST GRADUATE ---
+CSE501:Advanced Operating Systems:3
